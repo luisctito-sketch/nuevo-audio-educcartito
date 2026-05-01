@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Audio STEAMLab</title>
+  <style>
+    :root{
+      --rojo:#e62129;
+      --azul:#0057ff;
+      --amarillo:#ffd400;
+      --verde:#00a651;
+      --violeta:#7a35ff;
+      --celeste:#00b7ff;
+    }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(255,212,0,.35), transparent 25%),
+        radial-gradient(circle at 85% 10%, rgba(0,183,255,.28), transparent 24%),
+        linear-gradient(135deg,#ffffff 0%,#f3fbff 48%,#fff6cc 100%);
+      color:#222;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:24px;
+      text-align:center;
+    }
+    .card{
+      width:100%;
+      max-width:720px;
+      background:rgba(255,255,255,.96);
+      border:5px solid var(--amarillo);
+      border-radius:34px;
+      box-shadow:0 14px 42px rgba(0,0,0,.16);
+      padding:30px 26px;
+    }
+    .badge{
+      display:inline-block;
+      padding:9px 18px;
+      border-radius:999px;
+      color:white;
+      font-weight:900;
+      letter-spacing:.5px;
+      background:linear-gradient(90deg,var(--rojo),#ff8c00,var(--verde),var(--azul),var(--violeta));
+      text-shadow:0 2px 4px rgba(0,0,0,.25);
+      margin-bottom:14px;
+    }
+    h1{
+      margin:0;
+      font-size:clamp(34px,7vw,56px);
+      line-height:1.05;
+      color:var(--azul);
+    }
+    h2{
+      margin:12px 0 18px;
+      font-size:clamp(22px,4vw,32px);
+      color:var(--rojo);
+    }
+    p{
+      font-size:18px;
+      line-height:1.55;
+      max-width:620px;
+      margin:12px auto;
+    }
+    .audio-box{
+      margin:24px auto;
+      background:#f7fbff;
+      border:3px solid #d9efff;
+      border-radius:24px;
+      padding:18px;
+    }
+    audio{
+      width:100%;
+      margin-top:10px;
+    }
+    .frase{
+      margin-top:22px;
+      font-size:21px;
+      font-weight:900;
+      color:var(--verde);
+    }
+    .nota{
+      font-size:14px;
+      color:#666;
+      margin-top:14px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <div class="badge">CUADERNO STEAMLab · P3000 4000 5000</div>
+
+    <h1>Audio de Educcartito</h1>
+    <h2>Haz clic, escucha y aprende con alegría</h2>
+
+    <p>
+      Presiona el reproductor para escuchar el audio preparado para el cuaderno.
+      Este recurso puede abrirse desde un botón clicable en Word, PDF o desde un QR.
+    </p>
+
+    <div class="audio-box">
+      <strong>Presiona reproducir:</strong>
+      <audio controls preload="metadata">
+        <source src="audio_educcartito.mp3" type="audio/mpeg" />
+        Tu navegador no puede reproducir este audio.
+      </audio>
+    </div>
+
+    <div class="frase">
+      Aprender sin miedo también es hacer ciencia.
+    </div>
+
+    <p class="nota">
+      Si el audio no se escucha, verifica que el archivo MP3 se llame exactamente
+      audio_educcartito.mp3 y que esté en la misma carpeta que index.html.
+    </p>
+  </main>
+</body>
+</html>
